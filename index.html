@@ -10,15 +10,14 @@
   <meta name="apple-mobile-web-app-title" content="مشروع لأهلنا YLY" />
   <title>مشروع لأهلنا | اتحاد شباب يدير شباب YLY - وزارة الشباب والرياضة</title>
 
-  <!-- الخطوط العربية العصرية: Cairo & Tajawal -->
+ 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
 
-  <!-- مكتبة الأيقونات FontAwesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-  <!-- Tailwind CSS -->
+  
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -65,9 +64,7 @@
   </script>
 
   <style>
-    /* ==========================================================================
-       التنسيقات المخصصة والأنيميشن الاحترافي لمنصة لأهلنا - YLY
-       ========================================================================== */
+    
     * {
       box-sizing: border-box;
       -webkit-tap-highlight-color: transparent;
@@ -84,7 +81,7 @@
         radial-gradient(at 50% 100%, rgba(30, 136, 229, 0.09) 0px, transparent 50%);
     }
 
-    /* تأثير الزجاج العصري (Glassmorphism) */
+    
     .glass-header {
       background: rgba(255, 255, 255, 0.92);
       backdrop-filter: blur(14px);
@@ -99,7 +96,6 @@
       box-shadow: 0 12px 32px -8px rgba(10, 61, 145, 0.12);
     }
 
-    /* إطار الفيديو الترويجي المتوهج */
     .video-frame-glow {
       position: relative;
       border-radius: 1.75rem;
@@ -151,7 +147,7 @@
       transform: scale(1.12) rotate(8deg);
     }
 
-    /* تخصيص شريط التمرير */
+
     ::-webkit-scrollbar {
       width: 8px;
       height: 8px;
@@ -177,7 +173,7 @@
       user-select: none;
     }
 
-    /* إخفاء شريط التمرير الأفقي في بعض العناصر */
+
     .no-scrollbar::-webkit-scrollbar {
       display: none;
     }
@@ -189,17 +185,10 @@
 </head>
 <body class="min-h-screen flex flex-col selection:bg-yly-blue selection:text-white">
 
-  <!-- ========================================================================
-       1. الشريط العلوي الرسمي (Official Header - RTL)
-       - أقصى اليمين: لوجو وزارة الشباب والرياضة
-       - المنتصف: اسم المشروع وأزرار التثبيت والإشعارات والنقاط
-       - أقصى الشمال: لوجو اتحاد شباب يدير شباب YLY
-       ======================================================================== -->
   <header class="glass-header sticky top-0 z-40 w-full transition-all duration-300">
     <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 sm:py-3">
       <div class="flex items-center justify-between gap-2 sm:gap-4">
 
-        <!-- يمين الصفحة: لوجو وزارة الشباب والرياضة -->
         <div class="flex items-center gap-2 sm:gap-3 shrink-0">
           <div class="bg-white p-1.5 sm:p-2 rounded-2xl shadow-sm border border-slate-200/80 flex items-center justify-center hover:shadow-md transition">
             <img
@@ -215,7 +204,7 @@
           </div>
         </div>
 
-        <!-- منتصف الصفحة: عنوان المبادرة + شارات التفاعل (تثبيت، إشعارات، نقاط) -->
+       
         <div class="flex flex-col items-center text-center flex-1 min-w-0">
           <div class="flex items-center justify-center gap-1.5 sm:gap-2">
             <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] sm:text-xs font-extrabold bg-amber-100 text-amber-800 border border-amber-300">
@@ -229,9 +218,9 @@
             اتحاد شباب يدير شباب (YLY) — مع بعض نبني بكرة لأهلنا
           </p>
 
-          <!-- أزرار التحكم السريع في الهيدر -->
+      
           <div class="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 mt-1.5">
-            <!-- عداد النقاط الموحد -->
+        
             <button
               onclick="openCertificateModal()"
               title="اضغط لاستعراض نقاطك واستخراج شهادة سفير لأهلنا"
@@ -241,7 +230,7 @@
               <span>نقاطك: <strong id="headerTotalScore">0</strong></span>
             </button>
 
-            <!-- زر تفعيل الإشعارات -->
+           
             <button
               id="enableNotifBtn"
               onclick="requestNotificationPermission()"
@@ -251,7 +240,7 @@
               <span id="notifBtnText">تفعيل الإشعارات</span>
             </button>
 
-            <!-- زر تثبيت التطبيق على الجهاز (PWA) -->
+           
             <button
               id="installAppBtn"
               onclick="triggerInstallApp()"
@@ -263,7 +252,7 @@
           </div>
         </div>
 
-        <!-- شمال الصفحة: لوجو اتحاد شباب يدير شباب YLY -->
+     
         <div class="flex items-center gap-2 sm:gap-3 shrink-0">
           <div class="hidden xl:block text-left">
             <p class="text-[11px] font-bold text-yly-blue">YOUTH LEADING YOUTH</p>
@@ -282,7 +271,7 @@
       </div>
     </div>
 
-    <!-- شريط رسائل الدعم المتحرك من بيلو -->
+ 
     <div class="bg-gradient-to-l from-yly-dark via-yly-royal to-yly-blue text-white py-1.5 px-4 text-xs sm:text-sm overflow-hidden border-t border-white/15">
       <div class="max-w-7xl mx-auto flex items-center gap-3">
         <span class="shrink-0 inline-flex items-center gap-1.5 bg-amber-400 text-slate-900 font-black px-2.5 py-0.5 rounded-full text-[11px]">
@@ -304,9 +293,7 @@
     </div>
   </header>
 
-  <!-- ========================================================================
-       2. القسم الافتتاحي (Hero Section) + مشغل الفيديو الترويجي + شخصية بيلو
-       ======================================================================== -->
+
   <main class="flex-1">
     <section class="relative pt-6 sm:pt-10 pb-12 sm:pb-16 px-4 sm:px-6 overflow-hidden">
       <!-- عناصر زخرفية في الخلفية -->
@@ -316,7 +303,7 @@
       <div class="max-w-7xl mx-auto">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
 
-          <!-- العمود الأيمن: التعريف بالمشروع وشخصية بيلو التفاعلية -->
+ 
           <div class="lg:col-span-5 text-right space-y-5">
             <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-yly-royal font-extrabold text-xs sm:text-sm shadow-xs">
               <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping"></span>
@@ -331,7 +318,7 @@
               انطلاقاً من دور شباب مصر في بناء الجمهورية الجديدة تحت رعاية <strong class="text-yly-royal">وزارة الشباب والرياضة</strong>، يطلق اتحاد <strong class="text-yly-blue">شباب يدير شباب (YLY)</strong> مشروع <strong>"لأهلنا"</strong> لخدمة المجتمع عبر <strong>6 محاور تنموية متكاملة</strong>. استكشف كل محور، العب التحدي الخاص به، واجمع النقاط لتصبح سفيراً للمبادرة!
             </p>
 
-            <!-- بطاقة الترحيب التفاعلية مع بيلو -->
+           
             <div class="glass-card rounded-2xl p-4 flex items-center gap-4 border-r-4 border-r-yly-blue">
               <div class="relative shrink-0">
                 <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-gradient-to-b from-blue-50 to-blue-100 p-1 border border-blue-200 shadow-inner overflow-hidden flex items-center justify-center">
@@ -359,7 +346,7 @@
               </div>
             </div>
 
-            <!-- أزرار الإجراءات السريعة -->
+        
             <div class="flex flex-wrap items-center gap-3 pt-1">
               <a href="#pillarsSection" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-gradient-to-l from-yly-royal to-yly-blue text-white font-extrabold text-sm sm:text-base shadow-lg shadow-blue-900/20 hover:shadow-xl hover:-translate-y-0.5 transition">
                 <i class="fa-solid fa-compass"></i>
@@ -372,12 +359,11 @@
             </div>
           </div>
 
-          <!-- العمود الأيسر: مشغل الفيديو الترويجي التفاعلي -->
+      
           <div class="lg:col-span-7">
             <div class="video-frame-glow">
               <div id="videoWrapper" class="relative w-full aspect-video bg-slate-950 rounded-[1.45rem] overflow-hidden group">
 
-                <!-- عنصر الفيديو الفعلي (يعمل عند وضع رابط فيديو أو رفع ملف فيديو) -->
                 <video
                   id="projectPromoVideo"
                   class="w-full h-full object-cover hidden"
@@ -386,21 +372,20 @@
                   preload="metadata"
                 ></video>
 
-                <!-- كانفاس العرض الترويجي المتحرك التلقائي (يعمل كفيديو تعريفي تفاعلي جاهز حتى تضع الفيديو الخاص بك) -->
+                
                 <canvas id="promoFallbackCanvas" class="w-full h-full hidden"></canvas>
 
-                <!-- غلاف البوستر التفاعلي قبل الضغط على التشغيل -->
                 <div id="videoPosterOverlay" onclick="playProjectVideo()" class="absolute inset-0 cursor-pointer flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-yly-dark/95 via-yly-royal/90 to-slate-900/95 transition-all duration-500">
-                  <!-- شبكة زخرفية خفيفة -->
+            
                   <div class="absolute inset-0 opacity-15" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 22px 22px;"></div>
 
-                  <!-- شارة علوية داخل الفيديو -->
+        
                   <div class="relative z-10 flex items-center gap-3 mb-4 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/20">
                     <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
                     <span class="text-white text-xs sm:text-sm font-bold">الفيديو الرسمي لإطلاق مشروع لأهلنا - YLY</span>
                   </div>
 
-                  <!-- زر التشغيل المركزي المتوهج -->
+          
                   <button
                     type="button"
                     aria-label="تشغيل الفيديو"
@@ -417,7 +402,6 @@
                   </p>
                 </div>
 
-                <!-- شريط أدوات سفلي لاختيار فيديو محلي أو العودة للبوستر -->
                 <div class="absolute bottom-3 left-3 right-3 z-20 flex items-center justify-between gap-2 pointer-events-none">
                   <label class="pointer-events-auto inline-flex items-center gap-1.5 bg-slate-900/80 hover:bg-slate-900 text-white/90 hover:text-white text-[11px] sm:text-xs font-bold px-3 py-1.5 rounded-full border border-white/20 backdrop-blur-md cursor-pointer transition shadow">
                     <i class="fa-solid fa-upload text-amber-400"></i>
@@ -442,14 +426,10 @@
       </div>
     </section>
 
-    <!-- ========================================================================
-         3. قسم بوابات المحاور الستة (The 6 Pillars Interactive Portals)
-         - الخدمات | البيئة | الصحة | التعليم | التمكين الاقتصادي | الوعي
-         ======================================================================== -->
     <section id="pillarsSection" class="py-12 sm:py-16 px-4 sm:px-6 relative">
       <div class="max-w-7xl mx-auto">
 
-        <!-- عنوان القسم وشريط التقدم العام -->
+   
         <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-14 space-y-3">
           <span class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-amber-100 text-amber-800 text-xs sm:text-sm font-extrabold">
             <i class="fa-solid fa-layer-group"></i> 6 محاور تنموية × 6 ألعاب تفاعلية
@@ -461,7 +441,7 @@
             كل بوابة تفتح لك عالماً تفاعلياً يوضح أهداف المحور في مشروع "لأهلنا" مع لعبة مصغرة تحاكي دورك كمتطوع في YLY.
           </p>
 
-          <!-- شريط تقدم إنجاز المحاور الستة -->
+          
           <div class="bg-white p-3.5 rounded-2xl shadow-sm border border-slate-200/80 max-w-xl mx-auto mt-4">
             <div class="flex items-center justify-between text-xs sm:text-sm font-extrabold mb-2">
               <span class="text-yly-royal"><i class="fa-solid fa-flag-checkered ml-1 text-amber-500"></i> تقدمك في المحاور الستة:</span>
@@ -473,7 +453,6 @@
           </div>
         </div>
 
-        <!-- شبكة البوابات الستة (6 Interactive Portals Grid) -->
         <div id="pillarsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
           <!-- يتم توليد البوابات ديناميكياً بواسطة JavaScript لربطها بحالة التقدم والألعاب -->
         </div>
@@ -481,9 +460,6 @@
       </div>
     </section>
 
-    <!-- ========================================================================
-         4. قسم رسائل الدعم والتحفيز من بيلو + لوحة الإشعارات وتثبيت التطبيق
-         ======================================================================== -->
     <section class="py-12 px-4 sm:px-6 bg-gradient-to-b from-transparent to-blue-50/70">
       <div class="max-w-7xl mx-auto">
         <div class="glass-card rounded-3xl p-6 sm:p-10 border border-blue-200/70">
@@ -515,18 +491,16 @@
             </div>
           </div>
 
-          <!-- قائمة رسائل الدعم -->
+       
           <div id="supportMessagesGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6">
-            <!-- تُملأ تلقائياً من JavaScript -->
+       
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ========================================================================
-       5. التذييل الرسمي (Footer)
-       ======================================================================== -->
+ 
   <footer class="bg-yly-dark text-white pt-10 pb-8 px-4 sm:px-6 mt-8 border-t-4 border-amber-400">
     <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
       <div class="flex items-center gap-4">
@@ -552,9 +526,6 @@
     </div>
   </footer>
 
-  <!-- ========================================================================
-       6. شخصية بيلو العائمة التفاعلية (Floating Belo Mascot Assistant)
-       ======================================================================== -->
   <div id="floatingBeloWidget" class="fixed bottom-4 left-4 z-30 flex items-end gap-2 max-w-[290px] sm:max-w-xs">
     <div id="floatingBeloBubble" class="bg-white rounded-2xl rounded-bl-none p-3 shadow-xl border-2 border-yly-blue text-xs font-bold text-slate-800 transition-all duration-300">
       <div class="flex items-center justify-between gap-2 mb-1">
@@ -576,13 +547,10 @@
     </button>
   </div>
 
-  <!-- ========================================================================
-       7. نافذة بوابة المحور واللعبة التفاعلية (Pillar Portal & Mini-Game Modal)
-       ======================================================================== -->
   <div id="pillarGameModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-md flex items-center justify-center p-2 sm:p-4 overflow-y-auto">
     <div class="bg-white w-full max-w-5xl rounded-3xl shadow-2xl overflow-hidden border border-slate-200 my-auto animate-[fadeIn_0.25s_ease]">
 
-      <!-- رأس النافذة بلون المحور -->
+      
       <div id="modalHeaderBanner" class="bg-gradient-to-l from-yly-royal to-yly-blue text-white p-4 sm:p-6 flex items-center justify-between gap-4">
         <div class="flex items-center gap-3 sm:gap-4">
           <div id="modalPillarIcon" class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-white/20 backdrop-blur flex items-center justify-center text-2xl sm:text-3xl shadow-inner">
@@ -606,10 +574,9 @@
         </button>
       </div>
 
-      <!-- محتوى البوابة: نبذة عن المحور + ساحة اللعبة التفاعلية -->
       <div class="p-4 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-5 max-h-[82vh] overflow-y-auto">
 
-        <!-- الجانب الأيمن: تفاصيل المحور وتعليمات اللعبة وتوجيهات بيلو -->
+  
         <div class="lg:col-span-4 space-y-4 flex flex-col justify-between">
           <div class="space-y-3">
             <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200/80">
@@ -627,7 +594,7 @@
             </div>
           </div>
 
-          <!-- بيلو يشجع اللاعب داخل البوابة -->
+       
           <div class="bg-amber-50 rounded-2xl p-3.5 border border-amber-200 flex items-center gap-3">
             <img src="c:\Users\DELL\Desktop\YLY22\images.jpeg" alt="بيلو" class="w-14 h-14 rounded-xl object-cover border border-amber-300 shrink-0" />
             <div>
@@ -639,7 +606,6 @@
           </div>
         </div>
 
-        <!-- الجانب الأيسر: ساحة اللعبة التفاعلية (Interactive Game Arena) -->
         <div class="lg:col-span-8 flex flex-col">
           <!-- شريط حالة اللعبة (النقاط + الوقت + زر البدء) -->
           <div class="flex flex-wrap items-center justify-between gap-2 bg-slate-900 text-white px-4 py-2.5 rounded-t-2xl">
@@ -656,7 +622,6 @@
             </button>
           </div>
 
-          <!-- حاوية اللعبة (تستضيف Canvas أو واجهة التحدي التفاعلي حسب المحور) -->
           <div id="gameArenaContainer" class="relative w-full h-[360px] sm:h-[400px] bg-slate-950 rounded-b-2xl overflow-hidden border-2 border-slate-900 flex items-center justify-center">
             <!-- شاشة ما قبل البدء -->
             <div id="gameStartScreen" class="text-center p-6 text-white space-y-4 max-w-md">
@@ -673,14 +638,12 @@
               </button>
             </div>
 
-            <!-- كانفاس الألعاب الحركية -->
             <canvas id="pillarGameCanvas" class="game-canvas hidden"></canvas>
 
-            <!-- حاوية الألعاب التفاعلية المعتمدة على البطاقات/الاختيارات (التعليم، التمكين، الوعي) -->
+  
             <div id="interactiveQuizBoard" class="hidden w-full h-full p-4 sm:p-6 overflow-y-auto flex flex-col justify-between bg-gradient-to-br from-slate-900 via-yly-dark to-slate-950 text-white"></div>
           </div>
 
-          <!-- أزرار تحكم باللمس للهواتف (تظهر في الألعاب الحركية) -->
           <div id="mobileTouchControls" class="hidden grid-cols-3 gap-2 mt-2.5 sm:hidden">
             <button ontouchstart="setTouchKey('right', true)" ontouchend="setTouchKey('right', false)" onmousedown="setTouchKey('right', true)" onmouseup="setTouchKey('right', false)" class="py-3 bg-yly-royal text-white rounded-xl font-black text-lg active:bg-yly-blue">
               <i class="fa-solid fa-arrow-right"></i> يمين
@@ -698,9 +661,6 @@
     </div>
   </div>
 
-  <!-- ========================================================================
-       8. نافذة استخراج شهادة سفير مشروع لأهلنا (Certificate Modal)
-       ======================================================================== -->
   <div id="certificateModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-md flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
     <div class="bg-white w-full max-w-3xl rounded-3xl shadow-2xl overflow-hidden border border-slate-200 my-auto">
       <div class="bg-gradient-to-l from-yly-dark to-yly-royal text-white p-4 sm:p-5 flex items-center justify-between">
@@ -748,9 +708,7 @@
     </div>
   </div>
 
-  <!-- ========================================================================
-       9. نافذة إدارة رسائل الدعم وإرسال الإشعارات الفورية (Support & Push Panel)
-       ======================================================================== -->
+  
   <div id="adminSupportModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-md flex items-center justify-center p-3 sm:p-5">
     <div class="bg-white w-full max-w-lg rounded-3xl shadow-2xl overflow-hidden border border-slate-200">
       <div class="bg-gradient-to-l from-yly-royal to-yly-blue text-white p-4 sm:p-5 flex items-center justify-between">
@@ -798,9 +756,7 @@
     </div>
   </div>
 
-  <!-- ========================================================================
-       10. نافذة دليل تثبيت الموقع كتطبيق على الجهاز (PWA Install Guide Modal)
-       ======================================================================== -->
+
   <div id="installGuideModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-md flex items-center justify-center p-3 sm:p-5">
     <div class="bg-white w-full max-w-md rounded-3xl shadow-2xl overflow-hidden border border-slate-200">
       <div class="bg-gradient-to-l from-emerald-700 to-emerald-500 text-white p-4 sm:p-5 flex items-center justify-between">
@@ -825,27 +781,18 @@
     </div>
   </div>
 
-  <!-- صندوق إشعارات داخل الصفحة (Toast Notification Box - بديل احترافي لـ alert) -->
   <div id="toastContainer" class="fixed top-24 right-4 z-50 flex flex-col gap-2 max-w-xs sm:max-w-sm pointer-events-none"></div>
 
-  <!-- ========================================================================
-       11. أكواد JavaScript المتكاملة (المنطق، الألعاب الستة، PWA، الإشعارات، الصوت)
-       ======================================================================== -->
+ 
   <script>
-    /**
-     * =========================================================================
-     * [قسم الإعدادات السريعة - CONFIG]
-     * يمكنك تعديل روابط الصور أو رابط الفيديو الترويجي أو رسائل الدعم الافتراضية هنا بسهولة
-     * =========================================================================
-     */
+  
     const SITE_CONFIG = {
       logos: {
-        ministry: 'c:\Users\DELL\Desktop\YLY22\photo_5796201732420341513_y.jpg', // شعار وزارة الشباب والرياضة
-        yly: 'c:\Users\DELL\Desktop\YLY22\photo_5796201732420341515_y.jpg',      // شعار اتحاد YLY
-        belo: 'c:\Users\DELL\Desktop\YLY22\images.jpeg'                          // شخصية بيلو YLY
+        ministry: 'c:\Users\DELL\Desktop\YLY22\photo_5796201732420341513_y.jpg', 
+        yly: 'c:\Users\DELL\Desktop\YLY22\photo_5796201732420341515_y.jpg',     
+        belo: 'c:\Users\DELL\Desktop\YLY22\images.jpeg'                         
       },
-      // ضع هنا رابط ملف الفيديو الترويجي المباشر (مثل: 'promo.mp4') إذا توفر لديك على السيرفر
-      // إذا تُرك فارغاً ''، سيعمل عرض برومو تفاعلي متحرك مع إمكانية رفع فيديو من جهازك مباشرة!
+    
       videoUrl: '',
       defaultSupportMessages: [
         {
@@ -866,11 +813,7 @@
       ]
     };
 
-    /**
-     * =========================================================================
-     * [بيانات المحاور الستة لمشروع لأهلنا]
-     * =========================================================================
-     */
+ 
     const PILLARS_DATA = [
       {
         id: 'services',
@@ -958,11 +901,7 @@
       }
     ];
 
-    /**
-     * =========================================================================
-     * [إدارة الحالة والتخزين المحلي - State & LocalStorage]
-     * =========================================================================
-     */
+ 
     const STORAGE_KEY = 'yly_le_ahlina_state_v1';
     let appState = {
       scores: {
@@ -1012,12 +951,7 @@
       return Object.values(appState.scores).filter(score => score > 0).length;
     }
 
-    /**
-     * =========================================================================
-     * [نظام المؤثرات الصوتية المدمج - Web Audio API Synthesizer]
-     * يعمل بدون أي ملفات خارجية لإعطاء أصوات تفاعلية للألعاب والإشعارات
-     * =========================================================================
-     */
+
     let audioCtx = null;
     function playSynthSound(type = 'collect') {
       try {
@@ -1065,11 +999,7 @@
       }
     }
 
-    /**
-     * =========================================================================
-     * [نظام الإشعارات المنبثقة داخل الموقع (Toast UI)]
-     * =========================================================================
-     */
+  
     function showToast(title, message, icon = 'fa-bell', colorClass = 'border-yly-blue') {
       const container = document.getElementById('toastContainer');
       const toast = document.createElement('div');
@@ -1091,11 +1021,7 @@
       }, 4500);
     }
 
-    /**
-     * =========================================================================
-     * [تحديث الواجهة وبناء البوابات الستة]
-     * =========================================================================
-     */
+ 
     function renderPillarsGrid() {
       const grid = document.getElementById('pillarsGrid');
       grid.innerHTML = '';
@@ -1110,7 +1036,7 @@
 
         card.innerHTML = `
           <div>
-            <!-- رأس البوابة -->
+         
             <div class="flex items-center justify-between mb-5">
               <div class="portal-ring w-16 h-16 rounded-2xl bg-gradient-to-br ${pillar.gradient} text-white flex items-center justify-center text-2xl shadow-lg">
                 <i class="fa-solid ${pillar.icon}"></i>
@@ -1126,7 +1052,7 @@
               </div>
             </div>
 
-            <!-- عنوان المحور ووصفه -->
+            
             <h3 class="text-xl sm:text-2xl font-black text-slate-900 group-hover:text-yly-royal transition">
               ${pillar.title}
             </h3>
@@ -1136,7 +1062,7 @@
             </p>
           </div>
 
-          <!-- زر دخول البوابة واللعبة -->
+         
           <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
             <div class="flex items-center gap-2 text-xs font-extrabold text-slate-700">
               <i class="fa-solid fa-gamepad text-amber-500 text-base"></i>
@@ -1163,11 +1089,7 @@
       document.getElementById('overallProgressBar').style.width = `${(completed / 6) * 100}%`;
     }
 
-    /**
-     * =========================================================================
-     * [تفاعل شخصية بيلو (Belo Mascot Interaction)]
-     * =========================================================================
-     */
+    
     const BELO_QUOTES = [
       'أهلاً بيك يا بطل! كل محور بتكمله بيرفع اسم محافظتك في مشروع "لأهلنا" 💙',
       'عرفنا إن شباب YLY قد التحدي! جربت لعبة كاشف الشائعات في محور الوعي؟ 🔍',
@@ -1197,11 +1119,6 @@
       document.getElementById('floatingBeloBubble').classList.add('hidden');
     }
 
-    /**
-     * =========================================================================
-     * [مشغل الفيديو الترويجي التفاعلي + برومو متحرك مدمج]
-     * =========================================================================
-     */
     let promoAnimId = null;
 
     function playProjectVideo() {
@@ -1222,7 +1139,7 @@
         videoEl.classList.remove('hidden');
         videoEl.play().catch(() => {});
       } else {
-        // تشغيل عرض برومو تفاعلي احترافي بالكانفاس يعرض هوية مشروع لأهلنا
+        
         videoEl.classList.add('hidden');
         canvasEl.classList.remove('hidden');
         startAnimatedPromoShowcase(canvasEl);
@@ -1283,7 +1200,7 @@
         const slide = slides[slideIdx];
         const progressInSlide = (frame % 180) / 180;
 
-        // خلفية متدرجة ديناميكية
+      
         const grad = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
         grad.addColorStop(0, '#041738');
         grad.addColorStop(0.5, slide.color);
@@ -1291,7 +1208,7 @@
         ctx.fillStyle = grad;
         ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-        // دوائر ضوئية متحركة
+        
         for (let i = 0; i < 6; i++) {
           const x = (Math.sin(frame * 0.015 + i) * 0.4 + 0.5) * canvas.width;
           const y = (Math.cos(frame * 0.012 + i * 2) * 0.4 + 0.5) * canvas.height;
@@ -1301,7 +1218,7 @@
           ctx.fill();
         }
 
-        // رسم شخصية بيلو في الجانب
+        
         if (beloImg.complete && beloImg.naturalWidth > 0) {
           ctx.save();
           const floatY = Math.sin(frame * 0.06) * 10;
@@ -1314,7 +1231,7 @@
           ctx.restore();
         }
 
-        // النصوص الرئيسية
+        
         ctx.fillStyle = '#FCD34D';
         ctx.font = '900 22px Cairo, sans-serif';
         ctx.textAlign = 'center';
@@ -1328,7 +1245,7 @@
         ctx.font = '700 24px Cairo, sans-serif';
         ctx.fillText(slide.sub, canvas.width / 2 + 60, 315);
 
-        // شريط تقدم العرض بالأسفل
+        
         ctx.fillStyle = 'rgba(255,255,255,0.2)';
         ctx.fillRect(120, 440, canvas.width - 240, 8);
         ctx.fillStyle = '#F59E0B';
@@ -1340,11 +1257,7 @@
       drawPromo();
     }
 
-    /**
-     * =========================================================================
-     * [نظام بوابات المحاور والألعاب الستة التفاعلية (The 6 Mini-Games Engine)]
-     * =========================================================================
-     */
+
     let currentPillar = null;
     let activeGameLoop = null;
     let activeGameInterval = null;
@@ -1361,7 +1274,7 @@
 
       stopCurrentGame();
 
-      // تحديث بيانات النافذة
+      
       const banner = document.getElementById('modalHeaderBanner');
       banner.className = `bg-gradient-to-l ${pillar.gradient} text-white p-4 sm:p-6 flex items-center justify-between gap-4`;
       document.getElementById('modalPillarIcon').innerHTML = `<i class="fa-solid ${pillar.icon}"></i>`;
@@ -1372,7 +1285,7 @@
       document.getElementById('modalGameInstructions').textContent = pillar.instructions;
       document.getElementById('modalBeloCoach').textContent = pillar.beloTip;
 
-      // تهيئة شاشة البداية للعبة
+      
       document.getElementById('activeGameScore').textContent = '0';
       document.getElementById('activeGameTimer').textContent = '--';
       document.getElementById('gameStartIcon').className = `fa-solid ${pillar.icon}`;
@@ -1452,11 +1365,7 @@
       }
     }
 
-    /**
-     * -------------------------------------------------------------------------
-     * الألعاب الحركية (1. الخدمات | 2. البيئة | 3. الصحة)
-     * -------------------------------------------------------------------------
-     */
+  
     function launchArcadeCatcherGame(pillar, canvas) {
       const ctx = canvas.getContext('2d');
       canvas.width = 760;
@@ -1535,7 +1444,7 @@
         playSynthSound('win');
         recordPillarScore(pillar.id, score);
 
-        // رسم شاشة النتيجة النهائية على الكانفاس
+        
         ctx.fillStyle = 'rgba(2, 6, 23, 0.88)';
         ctx.fillRect(0, 0, canvas.width, canvas.height);
         ctx.fillStyle = '#FCD34D';
@@ -1638,11 +1547,7 @@
       loop();
     }
 
-    /**
-     * -------------------------------------------------------------------------
-     * اللعبة 4: محور التعليم - "بُناة فصول المستقبل"
-     * -------------------------------------------------------------------------
-     */
+   
     function launchEducationBuilderGame(board) {
       const questions = [
         {
@@ -1731,11 +1636,7 @@
       renderStep();
     }
 
-    /**
-     * -------------------------------------------------------------------------
-     * اللعبة 5: محور التمكين الاقتصادي - "رائد أعمال لأهلنا"
-     * -------------------------------------------------------------------------
-     */
+   
     function launchEconomySimulatorGame(board) {
       const rounds = [
         {
@@ -1815,11 +1716,6 @@
       renderSim();
     }
 
-    /**
-     * -------------------------------------------------------------------------
-     * اللعبة 6: محور الوعي - "كاشف الشائعات السريع"
-     * -------------------------------------------------------------------------
-     */
     function launchAwarenessFactGame(board) {
       const statements = [
         { text: 'مشاركة بياناتك البنكية وكلمة السر مع أي رابط مجهول على السوشيال ميديا آمن تماماً.', isFact: false },
@@ -1887,11 +1783,7 @@
       renderFact();
     }
 
-    /**
-     * =========================================================================
-     * [نظام استخراج وتحميل شهادة سفير مشروع لأهلنا (Canvas PNG Generator)]
-     * =========================================================================
-     */
+   
     function openCertificateModal() {
       const input = document.getElementById('ambassadorNameInput');
       if (appState.ambassadorName) input.value = appState.ambassadorName;
@@ -2010,11 +1902,6 @@
       showToast('تم تحميل الشهادة!', 'احتفظ بشهادتك وشاركها مع فريقك في YLY 🎉', 'fa-award');
     }
 
-    /**
-     * =========================================================================
-     * [نظام رسائل الدعم والإشعارات الفورية (Web Notifications API + Live Feed)]
-     * =========================================================================
-     */
     let tickerIdx = 0;
 
     function renderSupportMessages() {
@@ -2125,15 +2012,11 @@
       input.value = '';
       closeAdminSupportModal();
 
-      // إرسال إشعار فوري لجميع المستخدمين
+      
       sendBrowserNotification('رسالة دعم جديدة من بيلو 💙', text);
     }
 
-    /**
-     * =========================================================================
-     * [تهيئة التطبيق التقدمي PWA (Manifest + Service Worker) للتثبيت على الجهاز]
-     * =========================================================================
-     */
+
     let deferredInstallPrompt = null;
 
     function setupPWA() {
@@ -2168,7 +2051,7 @@
       linkEl.href = manifestURL;
       document.head.appendChild(linkEl);
 
-      // 2. تسجيل Service Worker مدمج لدعم العمل كتطبيق والإشعارات
+      
       if ('serviceWorker' in navigator) {
         const swCode = `
           self.addEventListener('install', (e) => self.skipWaiting());
@@ -2217,11 +2100,7 @@
       showToast('تم تصفير النقاط', 'يمكنك الآن إعادة خوض جميع التحديات من البداية.', 'fa-rotate-left');
     }
 
-    /**
-     * =========================================================================
-     * [تشغيل المنصة عند تحميل الصفحة]
-     * =========================================================================
-     */
+ 
     window.addEventListener('DOMContentLoaded', () => {
       loadAppState();
       renderPillarsGrid();
